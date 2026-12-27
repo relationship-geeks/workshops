@@ -5,11 +5,16 @@ draft = false
 type = "page"
 +++
 
-# Living polyamorous with books and people
+[Check the event out in the Hub](https://events.ccc.de/congress/2026/hub/en/event/book-discussion/)
+**Day 2 11:00–12:25 SoS Petersburg**
 
 You know how to fall in love with multiple books at once - but people?
+
 This is a list of the books we discussed at a workshop at the 40c3 and some more literature the workshophosts found usefull during their different stages of living non-monogamous. The books discussed in the workshop are highlighted.
+
 Workshophosts: Addy and Mika
+
+- [Paradigm beliefs reflection sheet](/publicfiles/40c3/paradigm_beliefs_reflection_worksheet.pdf)
 
 - Barash, David P. and Lipton, Judith Eve (2001): The Myth of Monogamy: Fidelity and Infidelity in Animals and People. New York, Henry Holt and Company L.L.C
 
