@@ -12,6 +12,7 @@ type = "page"
 ### [Andie Nordgren - The Road to Relationship Anarchy](https://theanarchistlibrary.org/library/andie-nordgren-the-road-to-relationship-anarchy)
 
 Years after writing the manifesto, Andie revisits the aspects of relationship anarchy he finds to be the most important:
+
 - creating loving relationships that do not cage people in;
 - resisting shaping relationships through norms of gender or sexuality;
 - acknowledging power dynamics and working to create relationships where people do not constrain one another, but rather come together through their free will.

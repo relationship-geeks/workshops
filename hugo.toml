@@ -25,24 +25,23 @@ home = ["HTML", "RSS", "JSON"]
   contentTypeName = "workshops"
   logo = { logoMark = "workshops $", logoText = "relationship_geeks", logoCursorColor = "#00ff00" }
 
-[menu]
-  [[menu.main]]
-    identifier = "about"
-    name = "About"
-    url = "https://events.ccc.de/congress/2025/hub/en/assembly/detail/relationship-geeks"
-    weight = 2
-
+# [menu]
 #  [[menu.main]]
-#    identifier = "workshops"
-#    name = "Workshops"
-#    url = "/workshops"
-#    weight = 1
+#    identifier = "about"
+#    name = "About"
+#    url = "https://events.ccc.de/congress/2025/hub/en/assembly/detail/relationship-geeks"
+#    weight = 2
+
+  [[menu.main]]
+    identifier = "workshops"
+    name = "Workshops"
+    url = "/workshops"
+    weight = 1
   [[menu.main]]
     identifier = "recommendations"
     name = "Syllabus"
     url = "recommendations"
     weight = 2
-
   [[menu.main]]
     identifier = "archive"
     name = "Archive"
