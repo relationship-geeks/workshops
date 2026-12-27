@@ -5,6 +5,10 @@ draft = false
 type = "page"
 +++
 
+## General theroy
+
+Check out the books listed in [Living polyamorously with books and people](https://workshop.relationship-geeks.de/workshops/books-and-people/).
+
 ## Relationship Anarchy
 
 ### [Andie Nordgren - The short instructional manifesto for relationship anarchy](https://theanarchistlibrary.org/library/andie-nordgren-the-short-instructional-manifesto-for-relationship-anarchy)
